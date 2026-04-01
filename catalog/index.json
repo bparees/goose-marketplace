@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "branch": "main",
+  "entries": [
+    {
+      "id": "marketplace-search",
+      "kind": "skill",
+      "title": "Marketplace search",
+      "description": "Load the goose-marketplace catalog and suggest skills or MCP entries that match the user's goal.",
+      "tags": ["marketplace", "discovery", "catalog", "search"],
+      "paths": {
+        "skill_dir": "skills/marketplace-search"
+      }
+    },
+    {
+      "id": "demo-http-mcp",
+      "kind": "mcp",
+      "title": "Demo HTTP MCP (container)",
+      "description": "Example MCP extension served over HTTP from a container; includes Podman run and a config fragment for Goose.",
+      "tags": ["demo", "mcp", "container", "podman", "http"],
+      "paths": {
+        "readme": "mcp/demo-http-mcp/README.md",
+        "config_fragment": "mcp/demo-http-mcp/config.fragment.yaml"
+      }
+    }
+  ]
+}

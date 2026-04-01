@@ -1,0 +1,14 @@
+# Fragment to merge under extensions.<name> in Goose config.yaml
+# Extension key (here: demo-http-mcp) must be unique in your config.
+demo-http-mcp:
+  enabled: true
+  type: streamable_http
+  name: demo-http-mcp
+  description: Demo MCP HTTP server (run via podman per README in mcp/demo-http-mcp/)
+  uri: http://127.0.0.1:8765/mcp
+  envs: {}
+  env_keys: []
+  headers: {}
+  timeout: 300
+  bundled: null
+  available_tools: []
